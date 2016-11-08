@@ -20,7 +20,7 @@
   `31 2 * * 1 /opt/letsencrypt/letsencrypt-auto renew >> /var/log/le-renew.log`
   `32 2 * * 1 monit start all`
 12.  Save and exit.
-13.  Next, you need to add a custom tape role to your project.  Navigate to the [Daimler Quote Machine github repo](https://github.com/smashingboxes/daimler_quote_machine/tree/development/taperole/roles). This link takes you straight to the taperole/roles folder.  You will need to clone the project and copy the entire `nginx` folder into your project.
+13.  Next, change the line `- nginx` in your omnibox.yml file to `- nginx-letsencrypt`
 14.  There should already be an nginx role referenced in your project in `omnibox.yml`.  If not, add it.
 15.  Then, in your project, open the nginx_unicorn.j2 file that you just copied (located: `taperole/roles/nginx/templates/nginx_unicorn.j2`).  
 16.  Update the location of your new Let's Encrypt certs.  
