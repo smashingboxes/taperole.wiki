@@ -31,9 +31,6 @@ Let's Encrypt certificates are good for three months.  We'll need to set up a cr
 ```
 
 * Save and exit.
-* You need to use the `nginx-letsencrypt` Ansible role. Change the line `- nginx` in your omnibox.yml file to `- nginx-letsencrypt`
-* Set the `domain` variable in your tape_vars.yml file (should be same as domain you set at the blue screen earlier).
-* Run `tape ansible everything`
 
 That's it!  Refresh your browser and make sure you have the green lock.  If not, you probably haven't set up nginx correctly.
 
