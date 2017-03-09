@@ -1,4 +1,5 @@
-# Setting Up Lets Encrypt
+# Setting Up Lets Encrypt Ubuntu 16 LTS
+
 * ssh into your server as root.
 * run: `git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt`
 * stop nginx by running: `monit stop all`
@@ -26,6 +27,7 @@ Let's Encrypt certificates are good for three months.  We'll need to set up a cr
 
 ```
 31 2 * * 1 /opt/letsencrypt/letsencrypt-auto renew >> /var/log/le-renew.log
+35 2 * * 1 /bin/systemctl reload nginx
 ```
 
 * Save and exit.
