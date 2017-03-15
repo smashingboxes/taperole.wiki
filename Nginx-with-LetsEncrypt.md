@@ -32,7 +32,7 @@ Let's Encrypt certificates are good for three months.  We'll need to set up a cr
 
 * Save and exit.
 
-That's it!  Refresh your browser and make sure you have the green lock.  If not, you probably haven't set up nginx correctly.
+That's it!  Open your server in a new tab (refreshing may still show insecure warning) and make sure you have the green lock.  If not, you probably haven't set up nginx correctly.
 
 More information:
 Digital ocean / Let's Encrypt [video tutorial](https://www.youtube.com/watch?v=m9aa7xqX67c)
