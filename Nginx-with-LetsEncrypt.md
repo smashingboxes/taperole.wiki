@@ -26,9 +26,9 @@ Let's Encrypt certificates are good for three months.  We'll need to set up a cr
 * Choose your favorite unix editor, and then insert:
 
 ```
-30 2 * * 1 monit stop all
+30 2 * * 1 monit stop nginx
 31 2 * * 1 /opt/letsencrypt/letsencrypt-auto renew >> /var/log/le-renew.log
-32 2 * * 1 monit start all
+32 2 * * 1 monit start nginx
 ```
 
 * Save and exit.
